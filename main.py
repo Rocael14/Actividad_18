@@ -30,20 +30,27 @@ class ConcursoBandasApp:
         self.ventana.config(menu=barra)
 
     def inscribir_banda(self):
-        print("Se abrió la ventana: Inscribir Banda")
-        tk.Toplevel(self.ventana).title("Inscribir Banda")
+            print("Se abrió la ventana: Inscribir Banda")
+            ventana_inscribir = tk.Toplevel(self.ventana)
+            ventana_inscribir.title("Inscribir Banda")
+            tk.Label(ventana_inscribir, text="Nombre Banda:").pack(pady=5)
+            tk.Entry(ventana_inscribir).pack(pady=5)
+            tk.Button(ventana_inscribir, text="Guardar", command=lambda: print("Banda inscrita")).pack(pady=10)
 
     def registrar_evaluacion(self):
         print("Se abrió la ventana: Registrar Evaluación")
-        tk.Toplevel(self.ventana).title("Registrar Evaluación")
+        vetana_registrar = tk.Toplevel(self.ventana)
+        vetana_registrar.title("Registrar Evaluacion")
 
     def listar_bandas(self):
         print("Se abrió la ventana: Listado de Bandas")
-        tk.Toplevel(self.ventana).title("Listado de Bandas")
+        ventana_listar = tk.Toplevel(self.ventana)
+        ventana_listar.title("Listado de Bandas")
 
     def ver_ranking(self):
         print("Se abrió la ventana: Ranking Final")
-        tk.Toplevel(self.ventana).title("Ranking Final")
+        ventana_ranking = tk.Toplevel(self.ventana)
+        ventana_ranking.title("Ranking Final")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
 import tkinter as tk
+from tkinter import ttk
 
 class ConcursoBandasApp:
     def __init__(self):
@@ -34,7 +35,14 @@ class ConcursoBandasApp:
             ventana_inscribir = tk.Toplevel(self.ventana)
             ventana_inscribir.title("Inscribir Banda")
             tk.Label(ventana_inscribir, text="Nombre Banda:").pack(pady=5)
-            tk.Entry(ventana_inscribir).pack(pady=5)
+            entrada_banda = tk.Entry(ventana_inscribir).pack(pady=5)
+            tk.Label(ventana_inscribir, text="Institucion:").pack(pady=5)
+            entrada_institucion = tk.Entry(ventana_inscribir).pack(pady=5)
+            tk.Label(ventana_inscribir, text="Categoria:").pack(pady=5)
+            categorias = ["Infantil", "Juvenil", "Mayor", "Profesional"]
+            combo_categoria = ttk.Combobox(ventana_inscribir, values=categorias, state="readonly")
+            combo_categoria.pack(pady=5)
+
             tk.Button(ventana_inscribir, text="Guardar", command=lambda: print("Banda inscrita")).pack(pady=10)
 
     def registrar_evaluacion(self):

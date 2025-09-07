@@ -39,7 +39,7 @@ class ConcursoBandasApp:
             tk.Label(ventana_inscribir, text="Institucion:").pack(pady=5)
             entrada_institucion = tk.Entry(ventana_inscribir).pack(pady=5)
             tk.Label(ventana_inscribir, text="Categoria:").pack(pady=5)
-            categorias = ["Infantil", "Juvenil", "Mayor", "Profesional"]
+            categorias = ["Primaria", "Básico", "Diversificado"]
             combo_categoria = ttk.Combobox(ventana_inscribir, values=categorias, state="readonly")
             combo_categoria.pack(pady=5)
 
